@@ -1,50 +1,64 @@
-<h1 align="center">Hi there, I'm YOUR NAME 👋</h1>
+<div align="center">
 
-<p align="center">
-  <em>A short one-line tagline about what you do or love building.</em>
-</p>
+# YOUR NAME
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=blue" alt="Profile views" />
-  <a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square" alt="Followers" /></a>
-</p>
+**Role or focus · e.g. Software Engineer building tools people actually enjoy using**
 
----
+[Website](https://yourwebsite.com) · [LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [X](https://x.com/YOUR_HANDLE) · [Email](mailto:you@example.com)
 
-## 🚀 About me
+</div>
 
-- 🔭 I'm currently working on **PROJECT NAME**
-- 🌱 I'm learning **TECHNOLOGY / SKILL**
-- 🤝 I'm looking to collaborate on **TOPIC**
-- 💬 Ask me about **TOPIC 1, TOPIC 2**
-- ⚡ Fun fact: **SOMETHING ABOUT YOU**
+<br>
 
-## 🛠️ Tech stack
+I like turning messy problems into simple, well-made software. Currently based in **CITY, COUNTRY**, open to interesting conversations and thoughtful collaborations.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,git,docker,linux" alt="Tech stack" />
-</p>
+<br>
 
-## 📌 Featured projects
+### Now
 
-| Project | Description |
-| --- | --- |
-| [**Project One**](https://github.com/YOUR_USERNAME/project-one) | What it does, in one sentence. |
-| [**Project Two**](https://github.com/YOUR_USERNAME/project-two) | What it does, in one sentence. |
-| [**Project Three**](https://github.com/YOUR_USERNAME/project-three) | What it does, in one sentence. |
+- **Building** — PROJECT NAME, a one-line description
+- **Learning** — TECHNOLOGY OR SKILL
+- **Reading** — BOOK OR TOPIC
 
-## 📊 GitHub stats
+<br>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+### Toolbox
 
-## 📫 Let's connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,python,react,nodejs,postgres,docker,git&theme=dark">
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=ts,python,react,nodejs,postgres,docker,git&theme=light">
+</picture>
 
-<p>
-  <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://yourwebsite.com"><img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<br>
+<br>
+
+### Selected work
+
+| | |
+| :-- | :-- |
+| **[Project One](https://github.com/YOUR_USERNAME/project-one)** | One clear sentence on what it does and why it matters. |
+| **[Project Two](https://github.com/YOUR_USERNAME/project-two)** | One clear sentence on what it does and why it matters. |
+| **[Project Three](https://github.com/YOUR_USERNAME/project-three)** | One clear sentence on what it does and why it matters. |
+
+<br>
+
+### Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=9ca3af&icon_color=ffffff">
+  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a&icon_color=24292f">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=9ca3af">
+  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a">
+</picture>
+
+</div>
+
+<br>
+
+<div align="center">
+  <sub>Less noise, more signal.</sub>
+</div>
