@@ -1,64 +1,45 @@
 <div align="center">
 
-# YOUR NAME
+<img src="assets/header.svg" alt="Mehmet Burak — Electronics & Software Engineer" width="100%">
 
-**Role or focus · e.g. Software Engineer building tools people actually enjoy using**
+<br>
 
-[Website](https://yourwebsite.com) · [LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [X](https://x.com/YOUR_HANDLE) · [Email](mailto:you@example.com)
+<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn"></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"></a>
+
+<br><br>
+
+<img src="assets/terminal.svg" alt="About Mehmet Burak" width="100%">
 
 </div>
 
 <br>
 
-I like turning messy problems into simple, well-made software. Currently based in **CITY, COUNTRY**, open to interesting conversations and thoughtful collaborations.
-
-<br>
-
-### Now
-
-- **Building** — PROJECT NAME, a one-line description
-- **Learning** — TECHNOLOGY OR SKILL
-- **Reading** — BOOK OR TOPIC
-
-<br>
-
-### Toolbox
+## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,python,react,nodejs,postgres,docker,git&theme=dark">
-  <img alt="Tech stack" src="https://skillicons.dev/icons?i=ts,python,react,nodejs,postgres,docker,git&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=matlab,py,js,c,cpp&theme=dark&perline=5">
+  <img alt="MATLAB, Python, JavaScript, C, C++" src="https://skillicons.dev/icons?i=matlab,py,js,c,cpp&theme=light&perline=5">
 </picture>
 
-<br>
-<br>
-
-### Selected work
-
-| | |
-| :-- | :-- |
-| **[Project One](https://github.com/YOUR_USERNAME/project-one)** | One clear sentence on what it does and why it matters. |
-| **[Project Two](https://github.com/YOUR_USERNAME/project-two)** | One clear sentence on what it does and why it matters. |
-| **[Project Three](https://github.com/YOUR_USERNAME/project-three)** | One clear sentence on what it does and why it matters. |
-
-<br>
-
-### Activity
+## Projects
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=9ca3af&icon_color=ffffff">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a&icon_color=24292f">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=9ca3af">
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=00000000&title_color=24292f&text_color=57606a">
-</picture>
+<a href="https://github.com/YOUR_USERNAME/detector-readout"><img width="32%" src="assets/card-pcb.svg" alt="Detector Read-out — custom three-board PCB system"></a>
+<a href="https://github.com/YOUR_USERNAME/antenna-10ghz"><img width="32%" src="assets/card-antenna.svg" alt="10 GHz Antenna Simulation in CST Studio"></a>
+<a href="https://github.com/YOUR_USERNAME/crypthon"><img width="32%" src="assets/card-crypthon.svg" alt="Crypthon — encrypted folder backup"></a>
 
 </div>
 
-<br>
+## Activity
 
 <div align="center">
-  <sub>Less noise, more signal.</sub>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages">
+
+<img src="assets/footer.svg" alt="" width="100%">
+
 </div>
