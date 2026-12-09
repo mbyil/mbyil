@@ -50,7 +50,7 @@
 
     <rect x="60" y="58" width="44" height="4" rx="2" fill="url(#accent)"/>
     <text class="name rise d1" x="58" y="124" fill="url(#accent)">Mehmet Burak</text>
-    <text class="role rise d2" x="60" y="164">Electronics &amp; Software Engineer</text>
+    <text class="role rise d2" x="60" y="164">Electrical &amp; Electronics Engineer</text>
     <text class="meta rise d3" x="60" y="198">detector electronics · RF simulation · security tools</text>
     <circle class="blip" cx="500" cy="193" r="4" fill="#4ade80"/>
   </g>
