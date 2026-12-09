@@ -10,7 +10,7 @@
   <text x="450" y="26" text-anchor="middle" class="mono o" style="font-size:13px">~/about — zsh</text>
   <g class="mono">
     <g class="l" style="animation-delay:.4s"><text x="30" y="78"><tspan class="p">❯</tspan> <tspan class="c">whoami</tspan></text></g>
-    <g class="l" style="animation-delay:1.1s"><text x="30" y="102" class="o">Mehmet Burak — I build hardware, then write the code that talks to it</text></g>
+    <g class="l" style="animation-delay:1.1s"><text x="30" y="102" class="o">Mehmet Burak — I build hardware, then write the code that talks to it.</text></g>
     <g class="l" style="animation-delay:1.9s"><text x="30" y="140"><tspan class="p">❯</tspan> <tspan class="c">cat</tspan> <tspan class="s">profile.md</tspan></text></g>
     <g class="l" style="animation-delay:2.6s">
       <text x="30" y="164"><tspan class="k">focus</tspan>   <tspan class="o">→</tspan> <tspan class="c">detector electronics · RF design · security tools</tspan></text>
