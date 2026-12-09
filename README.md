@@ -40,6 +40,8 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats">
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages">
 
-<img src="assets/footer.svg" alt="" width="100%">
+<br>
+
+<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
 
 </div>
